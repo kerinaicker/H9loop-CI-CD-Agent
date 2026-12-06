@@ -1,0 +1,6 @@
+{
+  "name": "H9loop CI/CD Agent — H9loop TriForge",
+  "description": "AI-powered Python CI/CD agent for automated bug fixing, feature implementation, real test verification, and human-gated GitHub Actions delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

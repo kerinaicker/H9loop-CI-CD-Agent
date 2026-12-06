@@ -1,0 +1,17 @@
+# Node / Web Dashboard
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+
+# Python & H9loop CI/CD Agent (R11)
+.env
+.env*
+!.env.example
+.venv/
+work/
+output/
+__pycache__/
+*.pyc
